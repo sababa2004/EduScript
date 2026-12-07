@@ -44,9 +44,9 @@ search is easy to trace and explain.
    subject array and compare each stored name with the incoming name.
 6. **Why cast the total to `double`?** It makes the division keep the
    fractional part. For example, 253 divided by 3 displays as 84.33.
-7. **How does the GPA work?** Grade and GPA come from the same table.
-   For example, an average of 79.50 receives A and 3.50, while 80 receives A+
-   and 4.00.
+7. **How does the GPA work?** Grade and GPA come from BUBT's published table.
+   For example, an average of 79.50 receives A and 3.75, while 80 receives A+
+   and 4.00. The scale also includes A-, B+, B-, and C+.
 8. **Where do line numbers come from?** Flex counts source newlines, and
    Bison reads those locations when reporting errors or running actions.
 9. **Why generate Bison output first?** Flex includes the generated Bison

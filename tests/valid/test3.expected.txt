@@ -4,5 +4,5 @@ Result for Asha (ID 103)
   MATH: 100
   Total: 100
   Average: 50.00
-  Grade: C
-  GPA: 2.00
+  Grade: C+
+  GPA: 2.50

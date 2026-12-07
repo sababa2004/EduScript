@@ -59,24 +59,41 @@ const char *assign_marks(Student *student, const char *subject, long marks)
 const char *calculate_grade(double average, double *gpa)
 {
     /* GPA is based on the unrounded overall average. */
+    /* BUBT's published 4.00 grading scale is used for this project. */
     if (average >= 80) {
         *gpa = 4.0;
         return "A+";
     }
+    if (average >= 75) {
+        *gpa = 3.75;
+        return "A";
+    }
     if (average >= 70) {
         *gpa = 3.5;
-        return "A";
+        return "A-";
+    }
+    if (average >= 65) {
+        *gpa = 3.25;
+        return "B+";
     }
     if (average >= 60) {
         *gpa = 3.0;
         return "B";
     }
+    if (average >= 55) {
+        *gpa = 2.75;
+        return "B-";
+    }
     if (average >= 50) {
-        *gpa = 2.0;
+        *gpa = 2.5;
+        return "C+";
+    }
+    if (average >= 45) {
+        *gpa = 2.25;
         return "C";
     }
     if (average >= 40) {
-        *gpa = 1.0;
+        *gpa = 2.0;
         return "D";
     }
     *gpa = 0.0;

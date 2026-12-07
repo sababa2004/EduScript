@@ -62,17 +62,23 @@ See [the full grammar](docs/grammar.md).
   per student, even across separate marks blocks. Subject names are case-sensitive.
 - Add all accepted subject marks to get the total. Divide that total by the
   number of subjects to get the average. Each subject has equal weight.
-- Use the unrounded average for the project-defined letter grade and GPA.
+- Use the unrounded average for the BUBT letter grade and GPA scale.
   Display the average and GPA to two decimal places.
 
 | Average | Grade | GPA |
 | --- | --- | --- |
 | 80 to 100 | A+ | 4.00 |
-| 70 to below 80 | A | 3.50 |
-| 60 to below 70 | B | 3.00 |
-| 50 to below 60 | C | 2.00 |
-| 40 to below 50 | D | 1.00 |
+| 75 to below 80 | A | 3.75 |
+| 70 to below 75 | A- | 3.50 |
+| 65 to below 70 | B+ | 3.25 |
+| 60 to below 65 | B | 3.00 |
+| 55 to below 60 | B- | 2.75 |
+| 50 to below 55 | C+ | 2.50 |
+| 45 to below 50 | C | 2.25 |
+| 40 to below 45 | D | 2.00 |
 | Below 40 | F | 0.00 |
+
+This scale follows BUBT's published [Evaluation & Grading System](https://www.bubt.edu.bd/page/evaluation-grading-system).
 
 ## Build and run
 

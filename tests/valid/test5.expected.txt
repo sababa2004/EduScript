@@ -6,10 +6,10 @@ Result for Rahim (ID 101)
   Total: 159
   Average: 79.50
   Grade: A
-  GPA: 3.50
+  GPA: 3.75
 Result for Karim (ID 102)
   CSE: 40
   Total: 40
   Average: 40.00
   Grade: D
-  GPA: 1.00
+  GPA: 2.00
