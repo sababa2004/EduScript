@@ -1,0 +1,3 @@
+STUDENT "Rahim" ID 101;
+MARKS 101 { CSE = 80; }
+MARKS 101 { CSE = 90; }

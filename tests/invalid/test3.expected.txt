@@ -1,0 +1,1 @@
+Line 2: semantic error: marks must be between 0 and 100
