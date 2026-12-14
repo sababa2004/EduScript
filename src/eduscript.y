@@ -10,6 +10,7 @@ int yylex(void);
 void yyerror(const char *message);
 int had_error = 0;
 static Student *marks_student;
+static int current_semester = 1;
 
 static void report_semantic_error(int line, const char *message)
 {
@@ -26,11 +27,13 @@ static void report_semantic_error(int line, const char *message)
 
 %union {
     long number;
+    double real;
     char text[TEXT_CAPACITY];
 }
 
-%token STUDENT MARKS RESULT ID
+%token STUDENT MARKS RESULT ID SEMESTER CGPA CREDIT
 %token <number> INTEGER "integer"
+%token <real> REAL "decimal"
 %token <text> STRING "quoted name" IDENTIFIER "identifier"
 
 %%
@@ -48,6 +51,8 @@ statement:
     student_declaration
   | marks_declaration
   | result_statement
+  | semester_statement
+  | cgpa_statement
   | IDENTIFIER {
         fprintf(stderr, "Line %d: syntax error: unknown command '%s'\n",
                 @1.first_line, $1);
@@ -73,6 +78,15 @@ marks_header:
     }
 ;
 
+semester_statement:
+    SEMESTER INTEGER ';' {
+        if ($2 < 1 || $2 > MAX_SEMESTERS)
+            report_semantic_error(@2.first_line, "semester must be between 1 and 12");
+        else
+            current_semester = (int)$2;
+    }
+;
+
 subject_list:
     subject_assignment
   | subject_list subject_assignment
@@ -81,13 +95,27 @@ subject_list:
 subject_assignment:
     IDENTIFIER '=' INTEGER ';' {
         if (marks_student != NULL)
-            report_semantic_error(@3.first_line, assign_marks(marks_student, $1, $3));
+            report_semantic_error(@3.first_line, assign_marks(marks_student, current_semester, $1, $3, 3.0));
+    }
+  | IDENTIFIER '=' INTEGER CREDIT INTEGER ';' {
+        if (marks_student != NULL)
+            report_semantic_error(@3.first_line, assign_marks(marks_student, current_semester, $1, $3, (double)$5));
+    }
+  | IDENTIFIER '=' INTEGER CREDIT REAL ';' {
+        if (marks_student != NULL)
+            report_semantic_error(@3.first_line, assign_marks(marks_student, current_semester, $1, $3, $5));
     }
 ;
 
 result_statement:
     RESULT INTEGER ';' {
-        report_semantic_error(@2.first_line, display_result($2));
+        report_semantic_error(@2.first_line, display_result($2, current_semester));
+    }
+;
+
+cgpa_statement:
+    CGPA INTEGER ';' {
+        report_semantic_error(@2.first_line, display_cgpa($2));
     }
 ;
 

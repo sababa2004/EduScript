@@ -17,8 +17,16 @@
 "STUDENT"                  return STUDENT;
 "MARKS"                    return MARKS;
 "RESULT"                   return RESULT;
+"SEMESTER"                 return SEMESTER;
+"CGPA"                     return CGPA;
+"CREDIT"                   return CREDIT;
 "ID"                       return ID;
 [=;{}]                     return yytext[0];
+
+[0-9]+\.[0-9]+             {
+    yylval.real = strtod(yytext, NULL);
+    return REAL;
+}
 
 -?[0-9]+                   {
     errno = 0;

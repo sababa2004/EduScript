@@ -1,0 +1,11 @@
+Registered Rahim (ID 101)
+Result for Rahim (ID 101, Semester 1)
+  CSE201: 85 (3.00 credits)
+  CSE202: 90 (1.50 credits)
+  SGPA: 4.00
+  Semester credits: 4.50
+Result for Rahim (ID 101, Semester 2)
+  CSE301: 75 (3.00 credits)
+  SGPA: 3.75
+  Semester credits: 3.00
+CGPA for Rahim (ID 101): 3.90

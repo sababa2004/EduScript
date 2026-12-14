@@ -1,8 +1,6 @@
 Registered Asha (ID 103)
-Result for Asha (ID 103)
-  CSE: 0
-  MATH: 100
-  Total: 100
-  Average: 50.00
-  Grade: C+
-  GPA: 2.50
+Result for Asha (ID 103, Semester 1)
+  CSE: 0 (3.00 credits)
+  MATH: 100 (3.00 credits)
+  SGPA: 2.00
+  Semester credits: 6.00

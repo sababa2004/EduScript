@@ -25,12 +25,12 @@ STUDENT "Rahim" ID 101;
 STUDENT "Karim" ID 102;
 
 MARKS 101 {
-    CSE = 85;
-    MATH = 90;
-    PHY = 78;
+    CSE201 = 85 CREDIT 3;
+    CSE202 = 90 CREDIT 1.5;
 }
 
 RESULT 101;
+CGPA 101;
 RESULT 102;
 ```
 
@@ -62,7 +62,8 @@ See [the full grammar](docs/grammar.md).
   per student, even across separate marks blocks. Subject names are case-sensitive.
 - Add all accepted subject marks to get the total. Divide that total by the
   number of subjects to get the average. Each subject has equal weight.
-- Use the unrounded average for the BUBT letter grade and GPA scale.
+- Use the unrounded average for the BUBT letter grade and grade point scale.
+- Use credit-weighted SGPA for one semester and credit-weighted CGPA across all stored semesters.
   Display the average and GPA to two decimal places.
 
 | Average | Grade | GPA |
@@ -78,7 +79,7 @@ See [the full grammar](docs/grammar.md).
 | 40 to below 45 | D | 2.00 |
 | Below 40 | F | 0.00 |
 
-This scale follows BUBT's published [Evaluation & Grading System](https://www.bubt.edu.bd/page/evaluation-grading-system).
+This scale follows BUBT's published [Evaluation & Grading System](https://www.bubt.edu.bd/page/evaluation-grading-system). BUBT theory courses commonly use 3.00 credits and laboratory courses commonly use 1.50 credits. EduScript accepts an explicit `CREDIT` value for each subject.
 
 ## Build and run
 

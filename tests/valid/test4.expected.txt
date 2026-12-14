@@ -1,9 +1,7 @@
 Registered Rahim (ID 101)
-Result for Rahim (ID 101)
-  CSE: 85
-  MATH: 90
-  PHY: 78
-  Total: 253
-  Average: 84.33
-  Grade: A+
-  GPA: 4.00
+Result for Rahim (ID 101, Semester 1)
+  CSE: 85 (3.00 credits)
+  MATH: 90 (3.00 credits)
+  PHY: 78 (3.00 credits)
+  SGPA: 3.92
+  Semester credits: 9.00

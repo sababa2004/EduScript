@@ -1,1 +1,1 @@
-Line 3: semantic error: duplicate subject for student
+Line 3: semantic error: duplicate subject for student in semester

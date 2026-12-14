@@ -1,15 +1,11 @@
 Registered Rahim (ID 101)
 Registered Karim (ID 102)
-Result for Rahim (ID 101)
-  CSE: 79
-  MATH: 80
-  Total: 159
-  Average: 79.50
-  Grade: A
-  GPA: 3.75
-Result for Karim (ID 102)
-  CSE: 40
-  Total: 40
-  Average: 40.00
-  Grade: D
-  GPA: 2.00
+Result for Rahim (ID 101, Semester 1)
+  CSE: 79 (3.00 credits)
+  MATH: 80 (3.00 credits)
+  SGPA: 3.88
+  Semester credits: 6.00
+Result for Karim (ID 102, Semester 1)
+  CSE: 40 (3.00 credits)
+  SGPA: 2.00
+  Semester credits: 3.00
