@@ -90,6 +90,7 @@ or MSYS2 shell with those tools on your PATH.
 make
 ./build/eduscript tests/valid/test4.edu
 ./build/eduscript --help
+make test
 ```
 
 On Windows with native GCC, the executable is `build/eduscript.exe`. From
@@ -115,8 +116,11 @@ print registrations or results from statements already processed.
 | `tests/valid/` | 1. Registration. 2. Multiple registrations and a result with no marks. 3. Marks at 0 and 100. 4. Multi-subject result and GPA. 5. Results for two students and separate marks blocks. |
 | `tests/invalid/` | 1. Missing semicolon. 2. Missing ID value. 3. Marks above 100. 4. Duplicate ID. 5. Unknown result ID. 6. Unknown marks ID. 7. Duplicate subject. 8. Negative marks. 9. Unknown command. 10. Invalid character. |
 
-To compare one valid and one invalid case in a shell, use `diff` on the
-captured output.
+The complete suite can be run with `make test`. It builds the executable if
+needed, runs every file in `tests/valid/` and `tests/invalid/`, checks the
+expected output and exit status, and prints a pass/fail summary.
+
+To compare one valid and one invalid case manually, use `diff` on the captured output.
 
 ```sh
 ./build/eduscript tests/valid/test4.edu > build/test.out

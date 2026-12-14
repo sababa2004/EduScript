@@ -8,8 +8,11 @@ ifeq ($(OS),Windows_NT)
 EXEEXT = .exe
 endif
 
-.PHONY: all
+.PHONY: all test
 all: build/eduscript$(EXEEXT)
+
+test: all
+	sh tests/run_tests.sh
 
 build/eduscript$(EXEEXT): build/eduscript.tab.c build/lex.yy.c src/student.c src/main.c src/student.h
 	$(CC) $(CPPFLAGS) $(CFLAGS) -Isrc -Ibuild $(filter %.c,$^) $(LDFLAGS) $(LDLIBS) -o $@
